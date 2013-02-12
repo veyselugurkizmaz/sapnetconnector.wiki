@@ -4,7 +4,7 @@ You have to use SAP.Net Connector **2.+** if you use .Net Framework **2.+** or *
 
 You have to use SAP.Net Connector **3.+** if you use .Net Framework **4.+** .
 
-# BEFORE USING CODES ( IMPORTANT ! ):
+## BEFORE USING CODES ( IMPORTANT ! )
 
 After downloading SAP.Net Connection codes, you have to add SAP.Net Connector's dll files (_sapnco.dll & sapnco_utils.dll_) as reference. 
 
